@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# data
+data/
+# personla md
+agent.md
+progress_log.md
+# model exported version
+ClothClassifierModel-v0.1.pth
